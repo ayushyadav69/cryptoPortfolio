@@ -1,6 +1,6 @@
 //
 //  PortfolioViewModel.swift
-//  CrypPortfolio
+//  cryptoPortfolio
 //
 //  Created by Ayush Yadav on 23/08/25.
 //
