@@ -185,9 +185,7 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 
 ## 📧 Contact
 
-Your Name - [@yourusername](https://twitter.com/yourusername) - your.email@example.com
-
-Project Link: [https://github.com/yourusername/crypto-portfolio-ios](https://github.com/yourusername/crypto-portfolio-ios)
+Email: ayush.dms.1415@gmail.com
 
 ---
 
